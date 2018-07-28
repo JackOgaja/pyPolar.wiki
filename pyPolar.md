@@ -1,5 +1,15 @@
 This wiki describes a collection of python scripts "pyPolar" for processing data for the Polar Low studies in the Arctic Ocean. 
 
+##### Table of Contents  
+[Headers](#Directory structure)
+[Headers](#pp core)
+[Headers](#polar pp)
+[Headers](#running the tool)
+[Headers](#The workflow)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+
 # Directory structure  
 Below is the tool's directory structure showing its modularity:  
 ```
