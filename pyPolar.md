@@ -130,4 +130,4 @@ The workflow
   
 3. The final step in the workflow for the __current task__ writes the selected data to a new .csv file with the name and path specified in the run script above. When the process is finished, a summary of the execution will appear in the screen as below.  
 
-[[https://github.com/JackOgaja/pyPolar/tree/master/docs/images/progressSummary1.png|alt=octocat]]
+[[https://github.com/JackOgaja/pyPolar/blob/master/docs/images/progressSummary1.png|alt=octocat]]
