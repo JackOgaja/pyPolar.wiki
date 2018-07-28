@@ -1,13 +1,13 @@
 This wiki describes a collection of python scripts "pyPolar" for processing data for the Polar Low studies in the Arctic Ocean. 
 
 ##### Table of Contents  
-[Directory structure](#directory structure)
-[pp core](#pp core)
-[polar pp](#polar pp)
-[running the tool](#running the tool)
-[The workflow](#the workflow)
+[Directory structure](#dir)
+[pp core](#ppcore)
+[polar pp](#polarpp)
+[running the tool](#run)
+[The workflow](#workflow)
 
-<a name="headers"/>
+<a name="dir"/>
 
 # Directory structure  
 Below is the tool's directory structure showing its modularity:  
@@ -26,6 +26,9 @@ Below is the tool's directory structure showing its modularity:
 |- clean.py  
 
 ```
+
+<a name="ppcore"/>
+
 pp core
 =======
 - `pp_core.py` contain base class `pp_core` where methods necessary to extend the tool's functionality are implemented. 
@@ -40,10 +43,14 @@ pp core
   * read and write .csv files. 
   * progress indicator.  
 
+<a name="polarpp"/>
+
 polar pp
 ========
 - `polar_pp.py` contains instances of `pp_core` and additional functions for collecting files for processing. The `combineFiles1` function defined here make it possible to combine multiple files (currently .csv) into a single file before manipulations. This process is however memory intensive and is not recommended for large files. Instead `combineFiles2` which creates a list of all files in the directory to be passed as an input to the reading method should be used.  
 - This file also contains `post_process` class which implements the reading and writing methods of an instance of `pp_core`. This makes it straight forward to call the a single method for `post_process` instance for data reading, manipulation, and writing in a single statement.  
+
+<a name="run"/>
 
 running the tool
 =================
@@ -125,6 +132,8 @@ pp.read_write()
 ```
 - It is also possible to make settings in `polar_pp.py` script and run it, however `run.py` is most appropriate as the highest level of execution.  
 - Processing a large number of files will require longer run time, however, apparently the script is efficient enough to process AIS data files for a whole year at ago.  
+
+<a name="workflow"/>
 
 The workflow
 =============  
