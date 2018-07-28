@@ -1,6 +1,5 @@
 This wiki describes a collection of python scripts "pyPolar" for processing data for the Polar Low studies in the Arctic Ocean. 
 
-[[_TOC_]]
 # Directory structure  
 Below is the tool's directory structure showing its modularity:  
 ```
