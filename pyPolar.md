@@ -122,11 +122,11 @@ The workflow
 =============  
 1. The first step in the workflow counts the number of files and the size of the generator (or number of rows to be examined in all files). The progress will be shown in the terminal as below: 
 
-![progress- file counting](images/progressStep1_1.png) 
+[[https://github.com/JackOgaja/pyPolar/blob/master/docs/images/progressStep1_1.png|alt=octocat]] 
   
 2. The second step in the workflow __(for the current task)__ selects data at specific time interval and for a given duration of 6 and 30+ hrs respectively. The time interval and duration should are user defined and can be specified in the run script. During this step a progress bar and estimated time left will be shown in the terminal as below.  
 
-![progress- file b4 finish](images/progressb4finish2.png) 
+[[https://github.com/JackOgaja/pyPolar/blob/master/docs/images/progressb4finish2.png|alt=octocat]] 
   
 3. The final step in the workflow for the __current task__ writes the selected data to a new .csv file with the name and path specified in the run script above. When the process is finished, a summary of the execution will appear in the screen as below.  
 
